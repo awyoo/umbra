@@ -23,6 +23,7 @@ Protocol 25 brought BN254 elliptic curve operations and Poseidon hashing as nati
 - [API Reference](#api-reference)
 - [Roadmap](#roadmap)
 - [Contributing](#contributing)
+- [Security](#security)
 - [License](#license)
 
 ---
@@ -198,6 +199,10 @@ Verifies a ZK proof against a deployed Soroban verifier contract.
 ## Contributing
 
 Contributions are welcome, especially from developers with ZK cryptography experience. See [CONTRIBUTING.md](./CONTRIBUTING.md).
+
+## Security
+
+Please report vulnerabilities privately. See [SECURITY.md](./SECURITY.md) for supported versions, scope, reporting channels, and disclosure timelines.
 
 ## License
 
