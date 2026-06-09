@@ -19,6 +19,7 @@ Protocol 25 brought BN254 elliptic curve operations and Poseidon hashing as nati
 - [Architecture](#architecture)
 - [Project Structure](#project-structure)
 - [Getting Started](#getting-started)
+- [Environment Variables](#environment-variables)
 - [Usage](#usage)
 - [API Reference](#api-reference)
 - [Roadmap](#roadmap)
@@ -93,6 +94,7 @@ umbra/
 ├── package.json
 ├── src/
 │   ├── index.ts          # Public API exports
+│   ├── config.ts         # Environment-driven SDK config
 │   ├── poseidon.ts       # Poseidon hash wrapper
 │   ├── bn254.ts          # BN254 curve operations
 │   └── proof.ts          # Proof generation & verification
@@ -115,6 +117,30 @@ umbra/
 ```bash
 npm install @umbra/sdk
 ```
+
+---
+
+## Environment Variables
+
+Umbra reads optional environment variables through `readUmbraConfig()` from `src/config.ts`. Empty values are treated as unset and fall back to defaults where available.
+
+| Variable                     | Type                       | Default                               | Description                                                                           |
+| ---------------------------- | -------------------------- | ------------------------------------- | ------------------------------------------------------------------------------------- |
+| `STELLAR_NETWORK`            | `"testnet"` or `"mainnet"` | `"testnet"`                           | Target Stellar network for SDK calls. Invalid values throw a configuration error.     |
+| `SOROBAN_RPC_URL`            | string                     | `https://soroban-testnet.stellar.org` | Soroban RPC endpoint used for contract simulation and submission.                     |
+| `UMBRA_VERIFIER_CONTRACT_ID` | string                     | undefined                             | Deployed verifier contract ID used by proof-verification examples and integrations.   |
+| `STELLAR_SECRET_KEY`         | string                     | undefined                             | Stellar signing key for local scripts and examples. Never commit a real secret key.   |
+| `UMBRA_DEBUG`                | boolean                    | `false`                               | Enables verbose SDK logging. Accepted truthy values are `1`, `true`, `yes`, and `on`. |
+
+```typescript
+import { readUmbraConfig } from "@umbra/sdk";
+
+const config = readUmbraConfig();
+console.log(config.stellarNetwork);
+console.log(config.sorobanRpcUrl);
+```
+
+Copy `.env.example` when setting up a local project and fill only the variables your integration needs.
 
 ---
 
