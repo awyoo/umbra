@@ -16,6 +16,12 @@ Thank you for helping bring privacy to the Stellar ecosystem!
 - Example dApps using Umbra
 - Tests and documentation
 
+## Changelog Updates
+
+For user-facing changes, update the `[Unreleased]` section in
+[`CHANGELOG.md`](./CHANGELOG.md) so SDK consumers can track what changed between
+versions.
+
 ## Code Style
 
 Run `npm run lint` before submitting.
