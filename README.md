@@ -21,6 +21,7 @@ Protocol 25 brought BN254 elliptic curve operations and Poseidon hashing as nati
 - [Getting Started](#getting-started)
 - [Usage](#usage)
 - [API Reference](#api-reference)
+- [Limitations](#limitations)
 - [Roadmap](#roadmap)
 - [Contributing](#contributing)
 - [License](#license)
@@ -179,6 +180,12 @@ Generates a ZK proof for the given circuit and private inputs.
 ### `verifyProof(proof, options): Promise<boolean>`
 
 Verifies a ZK proof against a deployed Soroban verifier contract.
+
+---
+
+## Limitations
+
+Umbra is currently a `0.1.0` pre-production SDK. Review [Known Limitations](./LIMITATIONS.md) before using it for production financial flows, mobile apps, non-BN254 circuits, or unaudited mainnet deployments.
 
 ---
 
