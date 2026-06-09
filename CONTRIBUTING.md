@@ -9,6 +9,13 @@ Thank you for helping bring privacy to the Stellar ecosystem!
 3. Commit your changes: `git commit -m "feat: your feature"`
 4. Push and open a Pull Request
 
+## Pull Requests
+
+GitHub pre-fills new pull requests with the project checklist from
+`.github/PULL_REQUEST_TEMPLATE.md`. Complete each applicable item before
+requesting review, including tests, TypeScript, ESLint, JSDoc, and changelog
+updates.
+
 ## Areas to Contribute
 
 - ZK primitive wrappers in `src/`
