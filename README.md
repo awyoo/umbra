@@ -197,7 +197,7 @@ Verifies a ZK proof against a deployed Soroban verifier contract.
 
 ## Contributing
 
-Contributions are welcome, especially from developers with ZK cryptography experience. See [CONTRIBUTING.md](./CONTRIBUTING.md).
+Contributions are welcome, especially from developers with ZK cryptography experience. See [CONTRIBUTING.md](./CONTRIBUTING.md) and the [IDE setup guide](./docs/ide-setup.md).
 
 ## License
 

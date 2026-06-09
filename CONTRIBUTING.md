@@ -9,6 +9,12 @@ Thank you for helping bring privacy to the Stellar ecosystem!
 3. Commit your changes: `git commit -m "feat: your feature"`
 4. Push and open a Pull Request
 
+## Developer Setup
+
+Use the [IDE setup guide](./docs/ide-setup.md) to configure VS Code
+recommendations, debugging profiles, environment variables, and JetBrains
+equivalent settings before starting development.
+
 ## Areas to Contribute
 
 - ZK primitive wrappers in `src/`
